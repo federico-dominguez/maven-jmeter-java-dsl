@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <!-- This module was also published with a richer model, Gradle metadata,  -->
+  <!-- which should be used instead. Do not delete the following line which  -->
+  <!-- is to indicate to Gradle or any Gradle module metadata file consumer  -->
+  <!-- that they should prefer consuming it instead. -->
+  <!-- do_not_remove: published-with-gradle-metadata -->
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.apache.jmeter</groupId>
+  <artifactId>ApacheJMeter_bom</artifactId>
+  <version>5.6.3</version>
+  <packaging>pom</packaging>
+  <name>Apache JMeter Bom</name>
+  <description>A platform that aligns versions of all JMeter components</description>
+  <url>https://jmeter.apache.org/</url>
+  <inceptionYear>1098</inceptionYear>
+  <licenses>
+    <license>
+      <name>The Apache License, Version 2.0</name>
+      <url>http://www.apache.org/licenses/LICENSE-2.0.txt</url>
+      <comments>A business-friendly OSS license</comments>
+    </license>
+  </licenses>
+  <scm>
+    <connection>scm:git:https://github.com/apache/jmeter.git</connection>
+    <developerConnection>scm:git:https://github.com/apache/jmeter.git</developerConnection>
+    <url>https://github.com/apache/jmeter</url>
+  </scm>
+  <issueManagement>
+    <system>GitHub Issues</system>
+    <url>https://github.com/apache/jmeter/issues</url>
+  </issueManagement>
+  <dependencyManagement>
+    <dependencies>
+      <dependency>
+        <groupId>org.apache.jmeter</groupId>
+        <artifactId>ApacheJMeter_bom-testing</artifactId>
+        <version>5.6.3</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.jmeter</groupId>
+        <artifactId>ApacheJMeter_components</artifactId>
+        <version>5.6.3</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.jmeter</groupId>
+        <artifactId>ApacheJMeter_config</artifactId>
+        <version>5.6.3</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.jmeter</groupId>
+        <artifactId>ApacheJMeter_core</artifactId>
+        <version>5.6.3</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.jmeter</groupId>
+        <artifactId>ApacheJMeter_functions</artifactId>
+        <version>5.6.3</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.jmeter</groupId>
+        <artifactId>jorphan</artifactId>
+        <version>5.6.3</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.jmeter</groupId>
+        <artifactId>ApacheJMeter</artifactId>
+        <version>5.6.3</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.jmeter</groupId>
+        <artifactId>ApacheJMeter_bolt</artifactId>
+        <version>5.6.3</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.jmeter</groupId>
+        <artifactId>ApacheJMeter_ftp</artifactId>
+        <version>5.6.3</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.jmeter</groupId>
+        <artifactId>ApacheJMeter_http</artifactId>
+        <version>5.6.3</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.jmeter</groupId>
+        <artifactId>ApacheJMeter_java</artifactId>
+        <version>5.6.3</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.jmeter</groupId>
+        <artifactId>ApacheJMeter_jdbc</artifactId>
+        <version>5.6.3</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.jmeter</groupId>
+        <artifactId>ApacheJMeter_jms</artifactId>
+        <version>5.6.3</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.jmeter</groupId>
+        <artifactId>ApacheJMeter_junit</artifactId>
+        <version>5.6.3</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.jmeter</groupId>
+        <artifactId>ApacheJMeter_junit-sample</artifactId>
+        <version>5.6.3</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.jmeter</groupId>
+        <artifactId>ApacheJMeter_ldap</artifactId>
+        <version>5.6.3</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.jmeter</groupId>
+        <artifactId>ApacheJMeter_mail</artifactId>
+        <version>5.6.3</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.jmeter</groupId>
+        <artifactId>ApacheJMeter_mongodb</artifactId>
+        <version>5.6.3</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.jmeter</groupId>
+        <artifactId>ApacheJMeter_native</artifactId>
+        <version>5.6.3</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.jmeter</groupId>
+        <artifactId>ApacheJMeter_tcp</artifactId>
+        <version>5.6.3</version>
+      </dependency>
+    </dependencies>
+  </dependencyManagement>
+</project>

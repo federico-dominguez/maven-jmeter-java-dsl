@@ -1,0 +1,4 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Mon Sep 02 16:05:00 UYT 2024
+surefire-testng-3.5.0.jar>central=
+surefire-testng-3.5.0.pom>central=

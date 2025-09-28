@@ -1,0 +1,4 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Sep 25 22:18:13 UYT 2025
+byte-buddy-1.12.21.jar>central=
+byte-buddy-1.12.21.pom>central=
